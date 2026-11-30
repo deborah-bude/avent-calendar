@@ -42,7 +42,7 @@
         "title": "Marque-page",
         "description": "Marque-page à colorier avec un bonhomme de neige déguisé en agneau tout mignon. Disponible en PNG transparent.",
         "document": "marque-page-bonhomme-de-neige.png",
-        "preview": "marque-page-bonhomme-de-neige.png"
+        "preview": "marque-page-bonhomme-de-neige-preview.png"
     },
     {
         "id": 6, 
@@ -61,7 +61,7 @@
         "title": "Marque-page",
         "description": "Marque-page à colorier en forme de gâteau de forêt noire. Disponible en PNG transparent.",
         "document": "marque-page-foret-noire.png",
-        "preview": "marque-page-foret-noire.png"
+        "preview": "marque-page-foret-noire-preview.png"
     },
     {
         "id": 8, 
@@ -87,7 +87,7 @@
         "title": "Marque-page",
         "description": "Marque-page à colorier en forme de vitrail avec un arbre de baies. Disponible en PNG transparent.",
         "document": "marque-page-vitrail.png",
-        "preview": "marque-page-vitrail.png"
+        "preview": "marque-page-vitrail-preview.png"
     },
     {
         "id": 11, 
