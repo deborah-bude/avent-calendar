@@ -19,7 +19,7 @@ export default function Home() {
 
   // Une case s'ouvre le jour correspondant de décembre 2026, à minuit (heure du visiteur).
   function isUnlocked(day: number) {
-    return today !== null && today >= new Date(2026, 11, day).getTime();
+    return today !== null && today >= new Date(2026, 10, day).getTime();
   }
 
   function caseType(type: string) {
