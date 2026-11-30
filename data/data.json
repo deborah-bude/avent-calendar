@@ -1,0 +1,215 @@
+[
+    {
+        "id": 1,
+        "content": "1", 
+        "type": "illustration",
+        "title": "Refsheet Skirona en version Noël",
+        "description": "Nouvelle refsheet de Skirona à l'occasion de Noël, dans une version hivernale pour célébrer Noël.",
+        "imgSrc": "refsheetnoel.png",
+        "imgAlt": "Refsheet de Skirona en version Noël"
+    }, 
+    {
+        "id": 2, 
+        "content": "2", 
+        "type": "activity",
+        "title": "Curseurs de souris",
+        "description": "Curseurs de souris sur le thème hivernal, créé spécialement pour ce calendrier de l'Avent. Ces curseurs de souris n'ont pas d'animation.",
+        "document": "curseur-personnalises.zip",
+        "preview": "curseur-preview.png"
+    }, 
+    {
+        "id": 3, 
+        "content": "3", 
+        "type": "riddle",
+        "title": "Qui suis-je ?",
+        "question": "Mon premier se jette lorsque vous jouez aux petits chevaux. Mon deuxième circule dans vos veines. Vous faites mon troisième quand il fait froid. C’est pendant mon tout qu’a lieu Noël. Qui suis-je ?",
+        "answer": "Décembre",
+        "hint": "C'est un moment de l'année où l'on célèbre Noël et le réveillon."
+    },
+    {
+        "id": 4, 
+        "content": "4", 
+        "type": "illustration",
+        "title": "Wooliam emmêlé dans les guirlandes de Noël",
+        "description": "Voici une illustration de Wooliam, petit agneau trop mignon, qui s'emmêle dans des guirlandes de Noël colorées.",
+        "imgSrc": "wooliam-guirlande.png",
+        "imgAlt": "Wooliam en train de s'emmêler dans des guirlandes de Noël colorées."
+    },
+    {
+        "id": 5, 
+        "content": "5", 
+        "type": "activity",
+        "title": "Marque-page",
+        "description": "Marque-page à colorier avec un bonhomme de neige déguisé en agneau tout mignon. Disponible en PNG transparent.",
+        "document": "marque-page-bonhomme-de-neige.png",
+        "preview": "marque-page-bonhomme-de-neige.png"
+    },
+    {
+        "id": 6, 
+        "content": "6", 
+        "type": "illustration",
+        "title": "Encadrement de photo de profil sur le thème de Noël",
+        "description": "Illustration réalisée à la main pour décorer les photos de profil sur les réseaux sociaux dans un thème hivernal.",
+        "imgSrc": "encadrement-pp.png",
+        "imgAlt": "Une illustration d'encadrement de photo de profil"
+    },
+    {
+        "id": 7, 
+        "content": "7", 
+        "type": "activity",
+        
+        "title": "Marque-page",
+        "description": "Marque-page à colorier en forme de gâteau de forêt noire. Disponible en PNG transparent.",
+        "document": "marque-page-foret-noire.png",
+        "preview": "marque-page-foret-noire.png"
+    },
+    {
+        "id": 8, 
+        "content": "8", 
+        "type": "riddle",
+        "title": "Énigme du Père Noël",
+        "question": "Monsieur et Madame Relande ont un fils. Comment s’appelle-t-il ?",
+        "answer": "Guy Relande",
+        "hint": "C'est quelque chose que l'on peut trouver dans les décorations de Noël."
+    },
+    {
+        "id": 9, 
+        "content": "9", 
+        "type": "joke",
+        "title": "Mystère dans la flaque",
+        "question": "Qu'est-ce qu'une carotte dans une flaque d'eau ?",
+        "answer": "Un bonhomme de neige après le redoux."
+    },
+    {
+        "id": 10, 
+        "content": "10", 
+        "type": "activity",
+        "title": "Marque-page",
+        "description": "Marque-page à colorier en forme de vitrail avec un arbre de baies. Disponible en PNG transparent.",
+        "document": "marque-page-vitrail.png",
+        "preview": "marque-page-vitrail.png"
+    },
+    {
+        "id": 11, 
+        "content": "11", 
+        "type": "illustration",
+        "title": "Guirlande Skirona",
+        "description": "Voici une illustration spéciale de Skirona en tant que guirlande pour décorer le sapin de Noël.",
+        "imgSrc": "guirlande-skirona.png",
+        "imgAlt": "Illustration de Skirona pouvant être utilisée comme décoration de Noël."
+    },
+    {
+        "id": 12, 
+        "content": "12", 
+        "type": "riddle",
+        "title": "Un chat coloré",
+        "question": "Comment appelle-t-on un chat tombé dans un pot de peinture le jour de Noël ?",
+        "answer": "Un sapin de Noël",
+        "hint": "C'est un chat ..."
+    },
+    {
+        "id": 13, 
+        "content": "13", 
+        "type": "joke",
+        "title": "L'animal de Noël",
+        "question": "Quel est l'animal le plus heureux à Noël ?",
+        "answer": "Le dindon... non, il a plutôt la chair de poule !"
+    },
+    {
+        "id": 14, 
+        "content": "14", 
+        "type": "illustration",
+        "title": "Un petit chat timide en décoration de Noël",
+        "description": "Voici une illustration d'un petit chat assez timide à imprimer et plastifier (si vous en avez envie) afin d'en faire une guirlande.",
+        "imgSrc": "guirlande-chat.png",
+        "imgAlt": "Un petit chat timide en guirlande prêt à être accroché au sapin de Noël"
+    },
+    {
+        "id": 15, 
+        "content": "15", 
+        "type": "activity",
+        "title": "Tutoriel - Modèle pour créer des décorations de Noël avec vos propres personnages, chats ou chiens",
+        "description": "Vous vous souvenez des cases 11 et 14 avec mon personnage et des chats en guirlande ? Voici les modèles ! Imprimez les modèles, puis dessinez et coloriez simplement par-dessus. Vous pouvez ensuite les plastifier et les accrocher à votre sapin à l'aide d'un fil ou d'une ficelle.",
+        "document": "guirlande_YCH.png",
+        "preview": "guirlande_YCH.png"
+    },
+    {
+        "id": 16, 
+        "content": "16", 
+        "type": "riddle",
+        "title": "Qui suis-je ?",
+        "question": "Je suis un dessert traditionnel de Noël. J'ai la forme d'un morceau de bois que l'on met dans la cheminée et je suis souvent recouvert de crème au chocolat. Qui suis-je ?",
+        "answer": "Bûche de Noël",
+        "hint": "Je suis un dessert en forme de rouleau que l'on déguste à la fin du repas de Noël."
+    },
+    {
+        "id": 17, 
+        "content": "17", 
+        "type": "joke",
+        "title": "Le comble du chocolatier",
+        "question": "Quel est le comble pour un chocolatier ?",
+        "answer": "De fondre sur place."
+    },
+    {
+        "id": 18, 
+        "content": "18", 
+        "type": "illustration",
+        "title": "Illustration de Skirona dans un petit bocal",
+        "description": "Bébou Skirona qui serre une étoile de Noël dans un petit bocal.",
+        "imgSrc": "skirona-chrismas.png",
+        "imgAlt": "Illustration de Skirona dans un petit bocal avec une étoile de Noël"
+    },
+    {
+        "id": 19, 
+        "content": "19", 
+        "type": "activity",
+        "title": "Étiquettes de Noël",
+        "description": "Étiquettes de Noël sur le thème des fêtes avec diverses couleurs (rouge, bleu, vert, doré, violet) dans le format 520 pixels x 378 pixels.",
+        "document": "etiquette.zip",
+        "preview": "etiquette-preview.png"
+    },
+    {
+        "id": 20, 
+        "content": "20", 
+        "type": "riddle",
+        "title": "Charade",
+        "question": "Mon premier est le contraire de froid. Mon deuxième se trouve en haut d’une chemise ou d’un manteau. Mon troisième vient en premier dans l’alphabet. Mon tout s’offre souvent à Noël.",
+        "answer": "Chocolat",
+        "hint": "C'est quelque chose que l'on peut manger."
+    },
+    {
+        "id": 21, 
+        "content": "21", 
+        "type": "activity",
+        "title": "Carte de vœux à imprimer",
+        "description": "Plus que quelques jours avant Noël ! Voici une carte de vœux à imprimer, plier en deux et personnaliser avec une petite case sur le devant pour mettre votre propre message.",
+        "document": "carte-voeux-preview.zip",
+        "preview": "carte-voeux-preview.png"
+    },
+    {
+        "id": 22, 
+        "content": "22", 
+        "type": "riddle",
+        "title": "Qui suis-je ?",
+        "question": "Du ciel, je tombe. Dans les airs, je voltige. Dans le lait, parfois, je flotte. Qui suis-je ?",
+        "answer": "Flocon",
+        "hint": "C'est un élément très froid."
+    },
+    {
+        "id": 23, 
+        "content": "23", 
+        "type": "joke",
+        "title": "Le secret du sapin",
+        "question": "Pourquoi le sapin de Noël est-il toujours vert ?",
+        "answer": "Parce qu'il ne connaît pas les autres couleurs."
+    },
+    {
+        "id": 24, 
+        "content": "24", 
+        "type": "illustration",
+        "title": "Padoru Padoru",
+        "description": "Joyeux Noël ! Skirona padoru vous souhaite un joyeux Noël !",
+        "imgSrc": "padoru-padoru-skirona.png",
+        "imgAlt": "Une image reprenant le thème Padoru Padoru avec Skirona"
+    }
+]

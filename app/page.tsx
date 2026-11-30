@@ -1,69 +1,86 @@
-import Image from "next/image";
+"use client";
+import { useState, useSyncExternalStore } from "react";
+import CaseCalendar from "../Componants/CaseCalendar";
+import NightModeToggle from "../Componants/Nightmode";
+import Popup from "../Componants/Popup";
+import data from "../data/data.json";
+
 
 export default function Home() {
+  const [selectedItem, setSelectedItem] = useState<(typeof data)[number] | null>(null);
+  const [isOpen, setIsOpen] = useState(false);
+  // Minuit du jour actuel, lu uniquement dans le navigateur (null au rendu serveur,
+  // donc toutes les cases sont verrouillées tant que la page n'est pas hydratée).
+  const today = useSyncExternalStore(
+    () => () => {},
+    () => new Date().setHours(0, 0, 0, 0),
+    () => null,
+  );
+
+  // Une case s'ouvre le jour correspondant de décembre 2026, à minuit (heure du visiteur).
+  function isUnlocked(day: number) {
+    return today !== null && today >= new Date(2026, 11, day).getTime();
+  }
+
+  function caseType(type: string) {
+    switch (type) {
+      case "riddle":
+        return "Énigme";
+      case "illustration":
+        return "Illustration";
+      case "activity":
+        return "Activité";
+      case "joke":
+        return "Blague";
+      default:
+        return type;
+    }
+  }
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <section className="text-center min-h-screen flex flex-col items-center justify-center p-10 bg-linear-to-t from-background-one to-background-two dark:from-background-one-dark dark:to-background-two-dark">
+      <NightModeToggle />
+      <h1 className="text-5xl font-bold mb-4 font-cinzel flex flex-col items-center justify-center">Calendrier <span className="text-2xl">de l&apos;avent</span></h1>
+      <h2 className="font-cinzel">✦ Décembre 2026 ✦</h2>
+      <section className="my-10">
+        <div className="gridCalendar">
+          {data.map((item) => {
+            const locked = !isUnlocked(item.id);
+            return (
+              <CaseCalendar
+                key={item.id}
+                className={`case-calendar-${item.id}`}
+                locked={locked}
+                onClick={() => {
+                  if (locked) return;
+                  setIsOpen(true);
+                  setSelectedItem(item);
+                }}
+              >
+                <h3 className="font-cinzel text-3xl">{item.id}</h3>
+                <p className="rounded-full bg-background-two dark:bg-background-two-dark p-2">
+                  {locked ? "🔒" : caseType(item.type)}
+                </p>
+              </CaseCalendar>
+            );
+          })}
+          <div className="case-calendar case-calendar-img1"></div>
+          <div className="case-calendar case-calendar-img2"></div>
+          
+          {isOpen && (
+            <Popup className="popup-case-calendar" current={selectedItem} isOpen={isOpen} setIsOpen={setIsOpen} />
+          )}
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+      </section>
+      <p className="font-nunito">
+        ✦ ✦ ✦
+      </p>
+      <p className="font-nunito">
+        Les cases passées restent accessibles jusqu&apos;au 31 décembre 2026.
+      </p>
+      <p className="my-5 text-sm">
+        Tout le site, les récompenses dans les cases et autres ont été réalisé par moi-même, je vous demanderais donc de respecter tout le travail qui a été réalisé en un mois. La seule chose que je n'ai pas fait son les énigmes et les blagues. Pour les activités manuelles, je les ai trouvé et réecrites pour que ça corresponde au format que je voulais.
+      </p>
+    </section>
   );
 }
