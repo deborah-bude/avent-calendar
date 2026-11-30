@@ -175,9 +175,9 @@ export default function Popup({ className, current, isOpen, setIsOpen }) {
                     type="button"
                     onClick={close}
                     aria-label="Fermer la popup"
-                    className="absolute right-3 top-3 flex h-9 w-9 cursor-pointer items-center justify-center rounded-full text-font transition-colors hover:bg-secondary/30 dark:text-font-dark dark:hover:bg-font-dark/10"
+                    className="absolute right-3 top-3 flex h-10 w-10 cursor-pointer items-center justify-center rounded-full text-font transition-colors dark:bg-white/50 hover:bg-secondary/30 dark:text-font-dark dark:hover:bg-font-dark/10"
                 >
-                    <Image src="/cross.svg" alt="" width={70} height={70} />
+                    <Image src="/cross.svg" alt="" width={100} height={100} />
                 </button>
 
                 <section className="flex flex-col items-center gap-3">
