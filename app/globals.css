@@ -41,19 +41,86 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
+/* Calendrier responsive :
+   - mobile (< 768px)   : 3 colonnes
+   - tablette (768px+)  : 6 colonnes
+   - bureau (1280px+)   : 10 colonnes (disposition d'origine)
+   Les lignes ont la même hauteur que les colonnes (cases carrées), calculée
+   à partir de la largeur du conteneur grâce aux unités de container query. */
+.calendar-wrapper {
+  container-type: inline-size;
+  width: 100%;
+  max-width: 480px;
+}
+
 .gridCalendar {
+  --cols: 3;
+  --gap: 0.5rem;
   display: grid;
+  gap: var(--gap);
+  grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+  grid-auto-rows: calc((100cqi - (var(--cols) - 1) * var(--gap)) / var(--cols));
   grid-template-areas:
-    "d13 d13 d09 d09 d18 d01 d01 d20 d20 d15"
-    "d13 d13 d05 d06 d06 d01 d01 d11 d03 d03"
-    "d22 d22 d05 d06 d06 d08 d08 d11 d03 d03"
-    "d07 d16 d16 d02 d02 d19 d14 d14 d21 d21"
-    "img2 img2 d17 d02 d02 d12 d12 d10 d21 d21"
-    "img2 img2 d17 d24 d24 d04 d04 d23 img1 img1"
-    "img2 img2 d17 d24 d24 d04 d04 d23 img1 img1";
-  gap: 1.5rem;
-  grid-template-columns: repeat(10, 110px);
-  grid-template-rows: repeat(7, 110px);
+    "d13 d13 d09"
+    "d13 d13 d18"
+    "d01 d20 d20"
+    "d01 d15 d05"
+    "d06 d06 d05"
+    "d06 d06 d11"
+    "d03 d03 d11"
+    "d03 d03 d22"
+    "d08 d08 d07"
+    "d16 d02 d02"
+    "d19 d02 d02"
+    "d14 d14 d21"
+    "img2 img2 d21"
+    "img2 img2 d17"
+    "d12 d10 d17"
+    "d24 d24 d23"
+    "d24 d24 d23"
+    "d04 d04 img1"
+    "d04 d04 img1";
+}
+
+@media (min-width: 768px) {
+  .calendar-wrapper {
+    max-width: 900px;
+  }
+
+  .gridCalendar {
+    --cols: 6;
+    --gap: 1rem;
+    grid-template-areas:
+      "d13 d13 d09 d09 d18 d01"
+      "d13 d13 d05 d06 d06 d01"
+      "d22 d22 d05 d06 d06 d20"
+      "d07 d16 d16 d11 d03 d03"
+      "d08 d08 d15 d11 d03 d03"
+      "d02 d02 d19 d14 d14 d21"
+      "d02 d02 d17 img2 img2 d21"
+      "d12 d12 d17 img2 img2 d10"
+      "d24 d24 d17 d04 d04 d23"
+      "d24 d24 img1 d04 d04 d23";
+  }
+}
+
+@media (min-width: 1280px) {
+  .calendar-wrapper {
+    max-width: 1316px;
+  }
+
+  .gridCalendar {
+    --cols: 10;
+    --gap: 1.5rem;
+    grid-template-areas:
+      "d13 d13 d09 d09 d18 d01 d01 d20 d20 d15"
+      "d13 d13 d05 d06 d06 d01 d01 d11 d03 d03"
+      "d22 d22 d05 d06 d06 d08 d08 d11 d03 d03"
+      "d07 d16 d16 d02 d02 d19 d14 d14 d21 d21"
+      "img2 img2 d17 d02 d02 d12 d12 d10 d21 d21"
+      "img2 img2 d17 d24 d24 d04 d04 d23 img1 img1"
+      "img2 img2 d17 d24 d24 d04 d04 d23 img1 img1";
+  }
 }
 
 .case-calendar-1 {

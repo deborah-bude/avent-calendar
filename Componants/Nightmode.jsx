@@ -37,7 +37,7 @@ export default function NightModeToggle() {
             onClick={toggle}
             aria-label="Changer de mode jour / nuit"
             title="Changer de mode jour / nuit"
-            className="night-mode-toggle fixed right-4 top-4 z-40 flex h-12 w-12 cursor-pointer items-center justify-center rounded-full border-2 border-secondary bg-background-one text-2xl shadow-md transition-colors hover:bg-primary dark:border-secondary-dark dark:bg-caseCalendar-one-dark dark:hover:bg-primary-dark"
+            className="night-mode-toggle fixed right-4 top-4 z-40 flex h-10 w-10 sm:h-12 sm:w-12 cursor-pointer items-center justify-center rounded-full border-2 border-secondary bg-background-one text-xl sm:text-2xl shadow-md transition-colors hover:bg-primary dark:border-secondary-dark dark:bg-caseCalendar-one-dark dark:hover:bg-primary-dark"
         >
             <span className="dark:hidden" aria-hidden="true">☀️</span>
             <span className="hidden dark:inline" aria-hidden="true">🌙</span>

@@ -56,7 +56,7 @@ export default function Popup({ className, current, isOpen, setIsOpen }) {
             case "riddle":
                 return (
                     <div className="flex w-full flex-col gap-5">
-                        <p className="text-lg leading-relaxed">
+                        <p className="text-base sm:text-lg leading-relaxed">
                             {item.question}
                         </p>
 
@@ -134,7 +134,7 @@ export default function Popup({ className, current, isOpen, setIsOpen }) {
             case "illustration":
                 return (
                     <figure className="flex flex-col items-center justify-center gap-6">
-                        <Image src={`calendar/${item.id}/${item.imgSrc}`} alt={item.imgAlt ?? item.title} width="300" height="100" unoptimized className="rounded-xl border-2 border-secondary" />
+                        <Image src={`calendar/${item.id}/${item.imgSrc}`} alt={item.imgAlt ?? item.title} width="300" height="100" unoptimized className="h-auto max-w-full rounded-xl border-2 border-secondary" />
                         {item.imgAlt && (
                             <figcaption className="mt-3 text-sm italic text-[#5E6A7A] dark:text-[#A5B2C4]">{item.description}</figcaption>
                         )}
@@ -144,7 +144,7 @@ export default function Popup({ className, current, isOpen, setIsOpen }) {
                 return (
                     <div className="flex flex-col items-center justify-center gap-6">
                         <p className="text-lg leading-relaxed">{item.description}</p>
-                        <Image src={`calendar/${item.id}/${item.preview}`} alt={item.imgAlt ?? item.title} width="300" height="100" unoptimized className="rounded-xl border-2 border-secondary" />
+                        <Image src={`calendar/${item.id}/${item.preview}`} alt={item.imgAlt ?? item.title} width="300" height="100" unoptimized className="h-auto max-w-full rounded-xl border-2 border-secondary" />
                         {item.document ? (
                             <a href={`calendar/${item.id}/${item.document}`} target="_blank" rel="noopener noreferrer" className={primaryButton}>
                                 Accéder à l&apos;activité
@@ -161,7 +161,7 @@ export default function Popup({ className, current, isOpen, setIsOpen }) {
 
     return (
         <section
-            className="popup-backdrop fixed inset-0 z-50 flex items-center justify-center bg-[#0F1726]/60 p-4 backdrop-blur-sm"
+            className="popup-backdrop fixed inset-0 z-50 flex items-center justify-center bg-[#0F1726]/60 p-3 sm:p-4 backdrop-blur-sm"
             onClick={close}
         >
             <div
@@ -169,7 +169,7 @@ export default function Popup({ className, current, isOpen, setIsOpen }) {
                 aria-modal="true"
                 aria-labelledby="popup-title"
                 onClick={(e) => e.stopPropagation()}
-                className={`popup ${className} popup-panel relative flex max-h-[90vh] w-full max-w-2xl flex-col items-center gap-6 overflow-y-auto rounded-2xl border-2 border-secondary bg-caseCalendar-one dark:bg-caseCalendar-one-dark px-6 py-8 text-center font-nunito text-font shadow-2xl dark:border-caseCalendar-two-dark dark:text-font-dark`}
+                className={`popup ${className} popup-panel relative flex max-h-[90dvh] w-full max-w-2xl flex-col items-center gap-5 sm:gap-6 overflow-y-auto rounded-2xl border-2 border-secondary bg-caseCalendar-one dark:bg-caseCalendar-one-dark px-4 py-6 sm:px-6 sm:py-8 text-center font-nunito text-font shadow-2xl dark:border-caseCalendar-two-dark dark:text-font-dark`}
             >
                 <button
                     type="button"
@@ -181,10 +181,10 @@ export default function Popup({ className, current, isOpen, setIsOpen }) {
                 </button>
 
                 <section className="flex flex-col items-center gap-3">
-                    <div className="flex h-20 w-20 items-center justify-center rounded-full border-2 border-secondary bg-background-one font-cinzel text-4xl shadow-md dark:border-caseCalendar-two-dark dark:bg-caseCalendar-one-dark">
+                    <div className="flex h-16 w-16 sm:h-20 sm:w-20 items-center justify-center rounded-full border-2 border-secondary bg-background-one font-cinzel text-3xl sm:text-4xl shadow-md dark:border-caseCalendar-two-dark dark:bg-caseCalendar-one-dark">
                         {current?.id}
                     </div>
-                    <h2 id="popup-title" className="font-cinzel text-xl md:text-2xl">
+                    <h2 id="popup-title" className="px-8 font-cinzel text-lg sm:text-xl md:text-2xl">
                         {current?.title}
                     </h2>
                     <p className="text-sm text-secondary" aria-hidden="true">✦ ✦ ✦</p>

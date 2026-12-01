@@ -38,11 +38,11 @@ export default function Home() {
   }
 
   return (
-    <section className="text-center min-h-screen flex flex-col items-center justify-center p-10 bg-linear-to-t from-background-one to-background-two dark:from-background-one-dark dark:to-background-two-dark">
+    <section className="text-center min-h-screen flex flex-col items-center justify-center px-4 pt-20 pb-8 sm:p-10 bg-linear-to-t from-background-one to-background-two dark:from-background-one-dark dark:to-background-two-dark">
       <NightModeToggle />
-      <h1 className="text-5xl font-bold mb-4 font-cinzel flex flex-col items-center justify-center">Calendrier <span className="text-2xl">de l&apos;avent</span></h1>
+      <h1 className="text-3xl sm:text-5xl font-bold mb-4 font-cinzel flex flex-col items-center justify-center">Calendrier <span className="text-lg sm:text-2xl">de l&apos;avent</span></h1>
       <h2 className="font-cinzel">✦ Décembre 2026 ✦</h2>
-      <section className="my-10">
+      <section className="calendar-wrapper my-8 sm:my-10">
         <div className="gridCalendar">
           {data.map((item) => {
             const locked = !isUnlocked(item.id);
@@ -57,8 +57,8 @@ export default function Home() {
                   setSelectedItem(item);
                 }}
               >
-                <h3 className="font-cinzel text-3xl">{item.id}</h3>
-                <p className="rounded-full bg-background-two dark:bg-background-two-dark p-2">
+                <h3 className="font-cinzel text-2xl xl:text-3xl">{item.id}</h3>
+                <p className="max-w-full truncate rounded-full bg-background-two dark:bg-background-two-dark px-1.5 py-0.5 text-[11px] sm:text-xs xl:text-base xl:p-2">
                   {locked ? "🔒" : caseType(item.type)}
                 </p>
               </CaseCalendar>
@@ -78,7 +78,7 @@ export default function Home() {
       <p className="font-nunito">
         Les cases passées restent accessibles jusqu&apos;au 31 décembre 2026.
       </p>
-      <p className="my-5 text-sm">
+      <p className="my-5 max-w-3xl text-sm">
         Tout le site, les récompenses dans les cases et autres ont été réalisé par moi-même, je vous demanderais donc de respecter tout le travail qui a été réalisé en un mois. La seule chose que je n'ai pas fait son les énigmes et les blagues. Pour les activités manuelles, je les ai trouvé et réecrites pour que ça corresponde au format que je voulais.
       </p>
     </section>
